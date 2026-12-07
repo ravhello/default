@@ -3,37 +3,55 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="A fork of the HACS default registry, with a record of the accepted Presence Bridge contribution.">
-  <title>HACS Default Registry · ravhello</title>
+  <title>HACS Default Registry · Riccardo Ravello</title>
+  <meta name="description" content="An upstream HACS catalog contribution that added Presence Bridge to the default integration registry.">
+  <meta property="og:title" content="HACS Default Registry · Riccardo Ravello">
+  <meta property="og:description" content="An upstream HACS catalog contribution that added Presence Bridge to the default integration registry.">
+  <meta property="og:url" content="https://ravhello.github.io/default/">
   <link rel="canonical" href="https://ravhello.github.io/default/">
+  <link rel="icon" href="data:,">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="/assets/portfolio/v1.css">
 </head>
-<body>
-  <a class="skip-link" href="#content">Skip to project</a>
-  <header class="frame">
-    <nav aria-label="Related sites">
-      <a href="https://ravhello.github.io/">All projects</a>
-      <a href="https://github.com/ravhello">ravhello on GitHub</a>
-    </nav>
+<body class="portfolio-page fork-page">
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="portfolio-bar">
+    <div class="portfolio-bar-inner">
+      <a class="portfolio-brand" href="/"><span class="portfolio-wordmark" aria-hidden="true">RR</span><span>Riccardo Ravello</span></a>
+      <nav class="portfolio-nav" aria-label="Portfolio">
+        <a href="/#projects">Projects</a>
+        <a href="https://github.com/ravhello/default">GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
   </header>
-  <main class="frame" id="content" tabindex="-1">
-    <div class="layout">
+  <main class="project-shell" id="content" tabindex="-1">
+    <section class="project-hero" aria-labelledby="project-title">
       <div>
-        <h1>HACS Default Registry</h1>
-        <p class="lead">The default registry is the list HACS uses to surface community projects for Home Assistant.</p>
-        <p class="attribution">This is the ravhello fork of hacs/default. The HACS maintainers publish the current registry upstream.</p>
-        <nav class="actions" aria-label="Project links">
-          <a class="action primary" href="https://github.com/hacs/default">Browse upstream registry</a>
-          <a class="action secondary" href="https://github.com/ravhello/default">Source fork</a>
+        <p class="project-kicker">Home Assistant catalog fork</p>
+        <h1 id="project-title">HACS Default Registry</h1>
+        <p class="project-lead">The HACS default registry lists community projects available to Home Assistant users. HACS maintains the authoritative list upstream.</p>
+        <nav class="project-actions" aria-label="Project links">
+          <a class="primary" href="https://github.com/hacs/default">Browse upstream registry</a>
+          <a href="https://github.com/ravhello/default">Source fork</a>
         </nav>
       </div>
-      <section class="evidence" aria-labelledby="evidence-title">
-        <h2 id="evidence-title">Presence Bridge in HACS</h2>
-        <p>Ravhello submitted Presence Bridge as an integration. HACS merged the contribution on November 5, 2026, into the default registry.</p>
+      <section class="project-panel" aria-labelledby="proof-title">
+        <h2 id="proof-title">Presence Bridge in HACS</h2>
+        <ol class="contribution-path" role="list">
+          <li><span class="path-label">Submission</span><strong>Presence Bridge integration</strong></li>
+          <li><span class="path-label">Upstream review</span><strong>Pull request #10597</strong></li>
+          <li><span class="path-label">Registry</span><strong>Listed in HACS</strong></li>
+        </ol>
+      </section>
+    </section>
+    <section class="project-block" aria-labelledby="evidence-title">
+      <h2 id="evidence-title">Presence Bridge joined the default registry</h2>
+      <p>Ravhello submitted the integration through this fork. HACS merged the contribution on November 5, 2026.</p>
+      <div class="project-actions">
         <a href="https://github.com/hacs/default/pull/10597">View the merged contribution</a>
         <a href="https://ravhello.github.io/presence-bridge/">Explore Presence Bridge</a>
-      </section>
-    </div>
+      </div>
+    </section>
   </main>
 </body>
 </html>
